@@ -9,3 +9,9 @@ node_modules/
 dist/
 build/
 *.env
+# Archivos locales
+informe de errores.txt
+
+# Configuración local de OpenCode
+.opencode/
+
